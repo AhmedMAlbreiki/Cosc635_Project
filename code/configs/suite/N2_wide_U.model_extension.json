@@ -1,0 +1,11 @@
+{
+  "recon_widths": [
+    48,
+    96,
+    144
+  ],
+  "lr_schedule": {
+    "kind": "cosine",
+    "final_fraction": 0.1
+  }
+}

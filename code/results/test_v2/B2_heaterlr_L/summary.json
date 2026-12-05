@@ -1,0 +1,43 @@
+{
+  "checkpoint": "models\\suite\\B2_heaterlr_L_selected\\checkpoint.json",
+  "checkpoint_sha256": "c17635cd0cb710fc85059fc8e3b35af914beee98f1e109d0308c5b3966140c49",
+  "checkpoint_step": 2100,
+  "stored_validation_iou": 0.8698718557134271,
+  "condition": "learned",
+  "split": "heldout_test_v2",
+  "per_family": 60,
+  "healthy": 60,
+  "noise_repeats": 2,
+  "threshold": 0.5,
+  "edge_band_mm": 1.0,
+  "edge_band_definition": "reference 50x50x3 mm voxel neighbourhood of 1.0 mm: +-(5, 1, 1) (z, y, x) voxels",
+  "simulated_plate_mm": [
+    50.0,
+    50.0,
+    3.0
+  ],
+  "equivalent_scale_k": 1.0,
+  "equivalent_plate_mm": [
+    50.0,
+    50.0,
+    3.0
+  ],
+  "equivalent_time_factor": 1.0,
+  "device": "cuda",
+  "torch": "2.14.0+cu130",
+  "seconds": 162.36106080003083,
+  "positives": 960,
+  "healthy_plates": 120,
+  "mean_iou_3d": 0.8592889948437611,
+  "mean_iou_3d_excl_rear_thinning": 0.8392007555989992,
+  "healthy_alarm_rate_ge1": 0.0,
+  "healthy_alarm_rate_ge5": 0.0,
+  "absorbed_J": [
+    11.999993324279785,
+    11.999993324279785
+  ],
+  "absorbed_J_equivalent": [
+    11.999993324279785,
+    11.999993324279785
+  ]
+}

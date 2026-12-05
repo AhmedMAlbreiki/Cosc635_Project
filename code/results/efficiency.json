@@ -1,0 +1,45 @@
+{
+  "checkpoint": "models\\3mm\\checkpoint.json",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.14.1+cu130",
+  "parameters": {
+    "reconstructor": 760213,
+    "heater": 11401,
+    "total": 771614,
+    "simulator": 0
+  },
+  "checkpoint_MB": 2.870631,
+  "GFLOPs_per_plate": {
+    "total": 12.991700544,
+    "reconstructor": 9.886700544,
+    "heater": 0.3402,
+    "simulator_and_camera": 2.7648
+  },
+  "GMACs_per_plate": {
+    "total": 6.495850272,
+    "reconstructor": 4.943350272,
+    "heater": 0.1701,
+    "simulator_and_camera": 1.3824
+  },
+  "flop_convention": "torch.utils.flop_counter: 2 FLOPs per multiply-add (GMACs = GFLOPs/2). Counts matmul/conv only; simulator figure covers its line-solve matmuls, elementwise ops count as zero.",
+  "memory_convention": "peak_gpu_memory_MB = torch.cuda.max_memory_allocated (tensors only, excludes CUDA context/cache)",
+  "simulated_acquisition": {
+    "batch_1": {
+      "seconds_per_acquisition_median": 0.2432208999998693,
+      "seconds_per_plate_median": 0.2432208999998693,
+      "peak_gpu_memory_MB": 62.228992
+    },
+    "batch_2": {
+      "seconds_per_acquisition_median": 0.24351579999938622,
+      "seconds_per_plate_median": 0.12175789999969311,
+      "peak_gpu_memory_MB": 115.15392
+    }
+  },
+  "recorded_sequence_decoder_only": {
+    "plates": 1,
+    "frames": 14,
+    "seconds_median": 0.017618949999814504,
+    "peak_gpu_memory_MB": 18.7392
+  }
+}

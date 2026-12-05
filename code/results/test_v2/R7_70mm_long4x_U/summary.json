@@ -1,0 +1,44 @@
+{
+  "checkpoint": "models\\suite\\R7_70mm_long4x_U_selected\\checkpoint.json",
+  "checkpoint_sha256": "4f2745a2094f9ea89ca31a37197688c230197a2ec4f6e0ed466d0b84e47d550b",
+  "checkpoint_step": 1700,
+  "heating_extension": null,
+  "stored_validation_iou": 0.8154005538672209,
+  "condition": "uniform",
+  "split": "heldout_test_v2",
+  "per_family": 60,
+  "healthy": 60,
+  "noise_repeats": 2,
+  "threshold": 0.5,
+  "edge_band_mm": 1.0,
+  "edge_band_definition": "reference 50x50x3 mm voxel neighbourhood of 1.0 mm: +-(5, 1, 1) (z, y, x) voxels",
+  "simulated_plate_mm": [
+    35.0,
+    35.0,
+    1.5
+  ],
+  "equivalent_scale_k": 2.0,
+  "equivalent_plate_mm": [
+    70.0,
+    70.0,
+    3.0
+  ],
+  "equivalent_time_factor": 4.0,
+  "device": "cuda",
+  "torch": "2.14.0+cu130",
+  "seconds": 210.86072720005177,
+  "positives": 960,
+  "healthy_plates": 120,
+  "mean_iou_3d": 0.8058966387063264,
+  "mean_iou_3d_excl_rear_thinning": 0.7782251211858932,
+  "healthy_alarm_rate_ge1": 0.0,
+  "healthy_alarm_rate_ge5": 0.0,
+  "absorbed_J": [
+    2.9400010108947754,
+    2.9400010108947754
+  ],
+  "absorbed_J_equivalent": [
+    23.520008087158203,
+    23.520008087158203
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "checkpoint": "models\\suite\\X1_amp3_L_selected\\checkpoint.json",
+  "checkpoint_sha256": "bfa35f59d87a944233bad563bab5a81e3ede9db3d7a9ed8c9046d91511dead71",
+  "checkpoint_step": 1900,
+  "heating_extension": {
+    "k": 3.0,
+    "lo": 0.1,
+    "hi": 1.0,
+    "scale": 5.0,
+    "z_ref": 0.0,
+    "z_sd": 1.0,
+    "mode": "amplify"
+  },
+  "stored_validation_iou": 0.8025087468558922,
+  "condition": "learned",
+  "split": "heldout_test_v2",
+  "per_family": 60,
+  "healthy": 60,
+  "noise_repeats": 2,
+  "threshold": 0.5,
+  "edge_band_mm": 1.0,
+  "edge_band_definition": "reference 50x50x3 mm voxel neighbourhood of 1.0 mm: +-(5, 1, 1) (z, y, x) voxels",
+  "simulated_plate_mm": [
+    50.0,
+    50.0,
+    3.0
+  ],
+  "equivalent_scale_k": 1.0,
+  "equivalent_plate_mm": [
+    50.0,
+    50.0,
+    3.0
+  ],
+  "equivalent_time_factor": 1.0,
+  "device": "cuda",
+  "torch": "2.14.0+cu130",
+  "seconds": 153.37069249991328,
+  "positives": 960,
+  "healthy_plates": 120,
+  "mean_iou_3d": 0.7865695082892974,
+  "mean_iou_3d_excl_rear_thinning": 0.7565622475175631,
+  "healthy_alarm_rate_ge1": 0.0,
+  "healthy_alarm_rate_ge5": 0.0,
+  "absorbed_J": [
+    11.999993324279785,
+    11.999993324279785
+  ],
+  "absorbed_J_equivalent": [
+    11.999993324279785,
+    11.999993324279785
+  ]
+}

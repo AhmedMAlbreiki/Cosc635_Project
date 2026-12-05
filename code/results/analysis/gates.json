@@ -1,0 +1,217 @@
+{
+  "rule": "pass iff mean(delta_X - delta_A0) >= 0.5 pp and paired 95% CI low > 0 (validation, 256 plates; single training run per arm, so CIs reflect plate variation only)",
+  "experiments": {
+    "A0": {
+      "learned_run": "A0_reference_L",
+      "uniform_run": "A0_reference_U",
+      "learned": 87.2012524632737,
+      "uniform": 87.03252875711769,
+      "delta": {
+        "n": 256,
+        "mean": 0.1687237061560154,
+        "sd": 2.4583584881805343,
+        "se": 0.1536474055112834,
+        "low": -0.13385575354745322,
+        "high": 0.47130316585948395,
+        "level": 0.95
+      }
+    },
+    "B1": {
+      "learned_run": "B1_history_L",
+      "uniform_run": "B1_history_U",
+      "learned": 86.92356697283685,
+      "uniform": 87.00570308137685,
+      "delta": {
+        "n": 256,
+        "mean": -0.08213610853999853,
+        "sd": 3.412079842081998,
+        "se": 0.2132549901301249,
+        "low": -0.5021014146766067,
+        "high": 0.33782919759660973,
+        "level": 0.95
+      },
+      "delta_minus_A0": {
+        "n": 256,
+        "mean": -0.2508598146960139,
+        "sd": 4.9006555714247915,
+        "se": 0.30629097321404947,
+        "low": -0.8540418656962225,
+        "high": 0.35232223630419457,
+        "level": 0.95
+      },
+      "gate_pass": false
+    },
+    "B2": {
+      "learned_run": "A0_reference_L",
+      "uniform_run": "A0_reference_U",
+      "learned": 87.2012524632737,
+      "uniform": 87.03252875711769,
+      "delta": {
+        "n": 256,
+        "mean": 0.1687237061560154,
+        "sd": 2.4583584881805343,
+        "se": 0.1536474055112834,
+        "low": -0.13385575354745322,
+        "high": 0.47130316585948395,
+        "level": 0.95
+      },
+      "tuning_trials": {
+        "learned": [
+          "A0_reference_L",
+          "B2_heaterlr_L"
+        ],
+        "uniform": [
+          "A0_reference_U",
+          "B2_tune_U"
+        ]
+      },
+      "delta_minus_A0": {
+        "n": 256,
+        "mean": 0.0,
+        "sd": 0.0,
+        "se": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "level": 0.95
+      },
+      "gate_pass": false
+    }
+  },
+  "regimes_not_carried": {
+    "R4": {
+      "learned_run": "R4_70mm_L",
+      "uniform_run": "R4_70mm_U",
+      "learned": 89.5061107352376,
+      "uniform": 89.65823901817203,
+      "delta": {
+        "n": 256,
+        "mean": -0.15212828293442726,
+        "sd": 2.232778140984936,
+        "se": 0.1395486338115585,
+        "low": -0.4269428825077193,
+        "high": 0.12268631663886476,
+        "level": 0.95
+      }
+    },
+    "R5": {
+      "learned_run": "R5_long4x_L",
+      "uniform_run": "R5_long4x_U",
+      "learned": 79.09653629176319,
+      "uniform": 78.898780583404,
+      "delta": {
+        "n": 256,
+        "mean": 0.19775570835918188,
+        "sd": 4.562065046258327,
+        "se": 0.28512906539114546,
+        "low": -0.3637519738871809,
+        "high": 0.7592633906055446,
+        "level": 0.95
+      }
+    },
+    "R6": {
+      "learned_run": "R6_long9x_L",
+      "uniform_run": "R6_long9x_U",
+      "learned": 62.548493477515876,
+      "uniform": 61.81835839233827,
+      "delta": {
+        "n": 256,
+        "mean": 0.7301350851776078,
+        "sd": 6.996614496481338,
+        "se": 0.4372884060300836,
+        "low": -0.13102159489049095,
+        "high": 1.5912917652457066,
+        "level": 0.95
+      }
+    },
+    "R7": {
+      "learned_run": "R7_70mm_long4x_L",
+      "uniform_run": "R7_70mm_long4x_U",
+      "learned": 82.1505161584355,
+      "uniform": 81.54005538672209,
+      "delta": {
+        "n": 256,
+        "mean": 0.6104607717134058,
+        "sd": 3.0131029047867104,
+        "se": 0.1883189315491694,
+        "low": 0.23960230931068327,
+        "high": 0.9813192341161285,
+        "level": 0.95
+      }
+    }
+  },
+  "exploratory_heating_not_carried": {
+    "X1": {
+      "run": "X1_amp3_L",
+      "comparator": "A0_reference_L",
+      "run_iou": 80.25087468558922,
+      "comparator_iou": 87.2012524632737,
+      "delta": {
+        "n": 256,
+        "mean": -6.95037777768448,
+        "sd": 7.286932087680877,
+        "se": 0.4554332554800548,
+        "low": -7.847267301562752,
+        "high": -6.053488253806208,
+        "level": 0.95
+      }
+    },
+    "X2": {
+      "run": "X2_temporal_open_L",
+      "comparator": "A0_reference_U",
+      "run_iou": 87.28928451891989,
+      "comparator_iou": 87.03252875711769,
+      "delta": {
+        "n": 256,
+        "mean": 0.2567557618021965,
+        "sd": 2.58051849626987,
+        "se": 0.16128240601686689,
+        "low": -0.06085938509773122,
+        "high": 0.5743709087021243,
+        "level": 0.95
+      }
+    },
+    "X3": {
+      "run": "X3_temporal_closed_L",
+      "comparator": "A0_reference_U",
+      "run_iou": 86.83130682911724,
+      "comparator_iou": 87.03252875711769,
+      "delta": {
+        "n": 256,
+        "mean": -0.20122192800045013,
+        "sd": 2.638154173350028,
+        "se": 0.16488463583437676,
+        "low": -0.5259309841550306,
+        "high": 0.12348712815413022,
+        "level": 0.95
+      }
+    },
+    "X4": {
+      "run": "X4_spatiotemporal_L",
+      "comparator": "A0_reference_L",
+      "run_iou": 87.2274620924145,
+      "comparator_iou": 87.2012524632737,
+      "delta": {
+        "n": 256,
+        "mean": 0.026209629140794277,
+        "sd": 2.8786303654161647,
+        "se": 0.1799143978385103,
+        "low": -0.32809769619086293,
+        "high": 0.3805169544724515,
+        "level": 0.95
+      }
+    }
+  },
+  "missing_or_incomplete": [
+    "B3",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "passing": [],
+  "carried_to_confirmation": "A0",
+  "carried_is_final": true,
+  "carried_runs": {
+    "learned": "A0_reference_L",
+    "uniform": "A0_reference_U"
+  }
+}

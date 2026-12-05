@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+# training output (selected checkpoints are exported to code/models/suite/)
+code/runs/
+*.tmp
+STOP

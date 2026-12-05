@@ -1,0 +1,121 @@
+{
+  "heating": {
+    "kind": "policy_closed_loop",
+    "mean_flux": 0.6,
+    "amplitude": 0.2,
+    "policy_width": 12,
+    "random_grid": 5,
+    "closed_loop_passes": 6,
+    "reconstruction_feedback": false,
+    "controller": "convlstm",
+    "closed_loop_strategy": "uniform"
+  },
+  "reconstruction": {
+    "kind": "recurrent_unet",
+    "output_target": "volume",
+    "temporal_memory": "convlstm",
+    "temporal_attention": false,
+    "encoder_skips": true,
+    "heating_history": false,
+    "loss": "soft_iou",
+    "pass_loss": "final_dominant",
+    "early_pass_weight": 0.1,
+    "wall_thickness_weight": 0.0,
+    "threshold": 0.5
+  },
+  "camera": {
+    "kind": "gaussian",
+    "white_noise_K": 0.01,
+    "height": 720,
+    "width": 1280,
+    "pixel_pitch_um": 12.0,
+    "wavelength_min_um": 8.0,
+    "wavelength_max_um": 14.0,
+    "spectral_points": 64,
+    "focal_length_mm": 36.13,
+    "specimen_width_mm": 50.0,
+    "specimen_height_mm": 50.0,
+    "specimen_height_fraction": 0.8,
+    "emissivity": 0.85,
+    "background_degC": 25.0,
+    "optics_transmission": 0.9,
+    "psf_sigma_pixels": 1.0,
+    "netd_K": 0.05,
+    "reference_degC": 25.0,
+    "bits": 14,
+    "calibration_low_degC": 0.0,
+    "calibration_high_degC": 100.0,
+    "nominal_fps": 30.0
+  },
+  "defects": {
+    "kind": "volumetric",
+    "families": [
+      "buried_ellipsoid",
+      "buried_box",
+      "tilted_ellipsoid",
+      "dual_void",
+      "rear_pocket",
+      "undercut",
+      "rear_thinning",
+      "rear_pitting"
+    ],
+    "seed": 20261007,
+    "wall_loss_min_fraction": 0.1,
+    "wall_loss_max_fraction": 0.6
+  },
+  "simulator": {
+    "kind": "fv",
+    "size_mode": "fixed",
+    "width_mm": 50.0,
+    "height_mm": 50.0,
+    "thickness_mm": 3.0,
+    "nxy": 50,
+    "nz": 16,
+    "dt_s": 0.01
+  },
+  "training": {
+    "device": "cuda",
+    "resume_checkpoint": "models/suite/N3_cont_U_init/checkpoint.json",
+    "batch_size": 32,
+    "physical_batch_size": 8,
+    "train_samples": 1024,
+    "validation_samples": 256,
+    "fresh_geometry_each_epoch": true,
+    "early_stopping_patience": 0,
+    "early_stopping_min_delta": 0.001,
+    "epochs": 500,
+    "max_steps": 2000,
+    "learning_rate": 6e-05,
+    "policy_learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "gradient_clip": 1.0,
+    "validation_every": 100,
+    "runtime_s": 21600,
+    "seed": 42
+  },
+  "inference": {
+    "checkpoint": "",
+    "input_path": "",
+    "noise_seed": 123
+  },
+  "_suite": {
+    "id": "N3_cont",
+    "arm": "U",
+    "tier": "D6",
+    "needs_transfer_init": false,
+    "model_extension": {
+      "recon_widths": [
+        24,
+        48,
+        72
+      ],
+      "lr_schedule": {
+        "kind": "cosine",
+        "final_fraction": 0.1
+      }
+    },
+    "export_final": true,
+    "description": "Deviation 6, aim A (control for N2): identical to N2_wide without widening (24/48/72 channels): A0_reference_U_selected continued for 2,000 updates at the A0 learning rates with the same cosine decay to 10% (scripts/model_ext.py). Evaluated model: the final checkpoint (_final); best validation (_selected) is secondary."
+  }
+}

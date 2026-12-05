@@ -1,0 +1,72 @@
+N1 s44 files were computed on the CPU (5 Dec, about 13:55): its camera-noise draws differ from the GPU runs, so its L value (72.79) differs from the stored GPU validation IoU (72.96); L, Loff and U of s44 share the same CPU draws. All other files ran on the GPU and reproduce the stored validation IoU.
+Units: entropy in mbit per voxel (H_all = band part + outside part); IoU in pp. L = learned heater, Loff = same learned-arm reconstructor with the heater forced uniform, U = uniform arm.
+
+=== C2 s42
+  H_all                    L    4.329 Loff    5.580 U    4.635 | L-U -0.306 [-0.429, -0.183]      heating L-Loff -1.251 [-1.418, -1.083]      recon Loff-U +0.945 [+0.721, +1.168]
+  Hsum_band_per_voxel      L    3.971 Loff    4.335 U    4.223 | L-U -0.252 [-0.357, -0.148]      heating L-Loff -0.364 [-0.454, -0.275]      recon Loff-U +0.112 [-0.019, +0.243]
+  Hsum_outside_per_voxel   L    0.359 Loff    1.245 U    0.412 | L-U -0.054 [-0.076, -0.031]      heating L-Loff -0.886 [-0.998, -0.774]      recon Loff-U +0.833 [+0.713, +0.953]
+  Hsum_defect_per_voxel    L    1.710 Loff    1.269 U    2.766 | L-U -1.056 [-1.396, -0.715]      heating L-Loff +0.441 [+0.371, +0.511]      recon Loff-U -1.497 [-1.807, -1.186]
+  iou                      L   89.321 Loff   63.229 U   89.116 | L-U +0.206 [-0.143, +0.554]      heating L-Loff +26.093 [+24.426, +27.759]   recon Loff-U -25.887 [-27.553, -24.221]
+  fp                       L   25.129 Loff  219.836 U   18.816 | L-U +6.312 [+4.306, +8.319]      heating L-Loff -194.707 [-214.038, -175.377] recon Loff-U +201.020 [+180.260, +221.779]
+  fn                       L   12.285 Loff    4.516 U   17.363 | L-U -5.078 [-6.351, -3.805]      heating L-Loff +7.770 [+6.435, +9.104]      recon Loff-U -12.848 [-14.369, -11.326]
+  share of total entropy in the boundary band (L): 91.7%; band = 1300 of 40000 voxels
+
+=== C2 s43
+  H_all                    L    4.591 Loff    5.869 U    4.536 | L-U +0.056 [-0.000, +0.112]      heating L-Loff -1.277 [-1.450, -1.104]      recon Loff-U +1.333 [+1.158, +1.508]
+  Hsum_band_per_voxel      L    4.156 Loff    4.583 U    4.128 | L-U +0.028 [-0.024, +0.081]      heating L-Loff -0.428 [-0.510, -0.345]      recon Loff-U +0.456 [+0.361, +0.551]
+  Hsum_outside_per_voxel   L    0.436 Loff    1.285 U    0.408 | L-U +0.027 [+0.008, +0.047]      heating L-Loff -0.849 [-0.964, -0.735]      recon Loff-U +0.877 [+0.765, +0.989]
+  Hsum_defect_per_voxel    L    2.326 Loff    1.781 U    2.272 | L-U +0.054 [+0.020, +0.088]      heating L-Loff +0.545 [+0.457, +0.633]      recon Loff-U -0.491 [-0.594, -0.388]
+  iou                      L   89.357 Loff   63.635 U   89.450 | L-U -0.092 [-0.353, +0.169]      heating L-Loff +25.722 [+24.025, +27.420]   recon Loff-U -25.814 [-27.513, -24.116]
+  fp                       L   21.234 Loff  211.387 U   23.473 | L-U -2.238 [-3.149, -1.327]      heating L-Loff -190.152 [-208.294, -172.011] recon Loff-U +187.914 [+169.763, +206.065]
+  fn                       L   14.797 Loff    4.152 U   13.188 | L-U +1.609 [+0.895, +2.324]      heating L-Loff +10.645 [+9.258, +12.031]    recon Loff-U -9.035 [-10.273, -7.797]
+  share of total entropy in the boundary band (L): 90.5%; band = 1300 of 40000 voxels
+
+=== A0 s42
+  H_all                    L    4.828 Loff    5.668 U    5.140 | L-U -0.312 [-0.391, -0.234]      heating L-Loff -0.840 [-0.969, -0.710]      recon Loff-U +0.527 [+0.364, +0.690]
+  Hsum_band_per_voxel      L    4.392 Loff    4.794 U    4.647 | L-U -0.255 [-0.324, -0.187]      heating L-Loff -0.402 [-0.485, -0.320]      recon Loff-U +0.147 [+0.040, +0.254]
+  Hsum_outside_per_voxel   L    0.436 Loff    0.874 U    0.493 | L-U -0.057 [-0.084, -0.030]      heating L-Loff -0.437 [-0.512, -0.363]      recon Loff-U +0.380 [+0.298, +0.463]
+  Hsum_defect_per_voxel    L    2.414 Loff    1.915 U    2.500 | L-U -0.086 [-0.137, -0.035]      heating L-Loff +0.499 [+0.416, +0.582]      recon Loff-U -0.585 [-0.672, -0.499]
+  iou                      L   87.201 Loff   70.112 U   87.033 | L-U +0.169 [-0.134, +0.471]      heating L-Loff +17.090 [+15.646, +18.533]   recon Loff-U -16.921 [-18.395, -15.447]
+  fp                       L   28.160 Loff  159.156 U   30.145 | L-U -1.984 [-3.017, -0.951]      heating L-Loff -130.996 [-145.345, -116.647] recon Loff-U +129.012 [+114.680, +143.343]
+  fn                       L   16.789 Loff    6.066 U   16.270 | L-U +0.520 [-0.313, +1.352]      heating L-Loff +10.723 [+9.306, +12.139]    recon Loff-U -10.203 [-11.670, -8.736]
+  share of total entropy in the boundary band (L): 91.0%; band = 1300 of 40000 voxels
+
+=== A0 s43
+  H_all                    L    4.482 Loff    5.429 U    5.018 | L-U -0.536 [-0.677, -0.396]      heating L-Loff -0.947 [-1.089, -0.805]      recon Loff-U +0.411 [+0.197, +0.624]
+  Hsum_band_per_voxel      L    4.152 Loff    4.554 U    4.549 | L-U -0.397 [-0.501, -0.293]      heating L-Loff -0.402 [-0.483, -0.320]      recon Loff-U +0.005 [-0.125, +0.134]
+  Hsum_outside_per_voxel   L    0.330 Loff    0.875 U    0.469 | L-U -0.139 [-0.182, -0.096]      heating L-Loff -0.545 [-0.633, -0.458]      recon Loff-U +0.406 [+0.300, +0.513]
+  Hsum_defect_per_voxel    L    2.239 Loff    1.839 U    2.231 | L-U +0.008 [-0.113, +0.129]      heating L-Loff +0.400 [+0.314, +0.486]      recon Loff-U -0.392 [-0.527, -0.257]
+  iou                      L   86.952 Loff   68.973 U   86.677 | L-U +0.275 [+0.009, +0.541]      heating L-Loff +17.979 [+16.499, +19.460]   recon Loff-U -17.704 [-19.212, -16.196]
+  fp                       L   30.613 Loff  163.465 U   36.719 | L-U -6.105 [-8.228, -3.983]      heating L-Loff -132.852 [-147.024, -118.679] recon Loff-U +126.746 [+113.597, +139.896]
+  fn                       L   14.578 Loff    6.605 U   12.020 | L-U +2.559 [+1.598, +3.519]      heating L-Loff +7.973 [+6.735, +9.211]      recon Loff-U -5.414 [-6.845, -3.983]
+  share of total entropy in the boundary band (L): 92.6%; band = 1300 of 40000 voxels
+
+=== N1 s42
+  H_all                    L    7.814 Loff    7.436 U    7.999 | L-U -0.185 [-0.367, -0.002]      heating L-Loff +0.378 [+0.305, +0.450]      recon Loff-U -0.563 [-0.738, -0.387]
+  Hsum_band_per_voxel      L    6.598 Loff    6.371 U    6.834 | L-U -0.235 [-0.388, -0.082]      heating L-Loff +0.228 [+0.166, +0.290]      recon Loff-U -0.463 [-0.599, -0.326]
+  Hsum_outside_per_voxel   L    1.216 Loff    1.066 U    1.165 | L-U +0.050 [-0.027, +0.128]      heating L-Loff +0.150 [+0.108, +0.192]      recon Loff-U -0.100 [-0.190, -0.009]
+  Hsum_defect_per_voxel    L    2.946 Loff    3.512 U    2.939 | L-U +0.006 [-0.131, +0.144]      heating L-Loff -0.566 [-0.653, -0.480]      recon Loff-U +0.573 [+0.413, +0.732]
+  iou                      L   72.479 Loff   70.622 U   72.367 | L-U +0.112 [-0.388, +0.612]      heating L-Loff +1.857 [+0.965, +2.749]      recon Loff-U -1.745 [-2.583, -0.907]
+  fp                       L   82.559 Loff   45.137 U   78.367 | L-U +4.191 [+2.360, +6.023]      heating L-Loff +37.422 [+33.069, +41.774]   recon Loff-U -33.230 [-37.927, -28.534]
+  fn                       L   28.340 Loff   62.727 U   31.703 | L-U -3.363 [-4.587, -2.139]      heating L-Loff -34.387 [-38.580, -30.193]   recon Loff-U +31.023 [+26.627, +35.420]
+  share of total entropy in the boundary band (L): 84.4%; band = 1300 of 40000 voxels
+
+=== N1 s43
+  H_all                    L    7.617 Loff    7.112 U    7.684 | L-U -0.067 [-0.142, +0.008]      heating L-Loff +0.505 [+0.424, +0.585]      recon Loff-U -0.572 [-0.663, -0.481]
+  Hsum_band_per_voxel      L    6.466 Loff    6.227 U    6.534 | L-U -0.068 [-0.135, -0.001]      heating L-Loff +0.239 [+0.170, +0.308]      recon Loff-U -0.307 [-0.381, -0.234]
+  Hsum_outside_per_voxel   L    1.151 Loff    0.885 U    1.150 | L-U +0.001 [-0.024, +0.026]      heating L-Loff +0.265 [+0.208, +0.323]      recon Loff-U -0.264 [-0.326, -0.203]
+  Hsum_defect_per_voxel    L    3.112 Loff    3.908 U    3.210 | L-U -0.098 [-0.222, +0.025]      heating L-Loff -0.796 [-0.920, -0.672]      recon Loff-U +0.698 [+0.518, +0.877]
+  iou                      L   73.136 Loff   68.642 U   72.152 | L-U +0.984 [+0.670, +1.297]      heating L-Loff +4.494 [+3.450, +5.538]      recon Loff-U -3.511 [-4.516, -2.505]
+  fp                       L   79.305 Loff   28.133 U   82.418 | L-U -3.113 [-4.637, -1.589]      heating L-Loff +51.172 [+44.578, +57.766]   recon Loff-U -54.285 [-61.486, -47.084]
+  fn                       L   29.039 Loff   79.148 U   30.250 | L-U -1.211 [-2.027, -0.395]      heating L-Loff -50.109 [-55.723, -44.496]   recon Loff-U +48.898 [+43.089, +54.708]
+  share of total entropy in the boundary band (L): 84.9%; band = 1300 of 40000 voxels
+
+=== N1 s44
+  H_all                    L    7.534 Loff    7.217 U    7.502 | L-U +0.032 [-0.076, +0.140]      heating L-Loff +0.318 [+0.247, +0.388]      recon Loff-U -0.285 [-0.384, -0.187]
+  Hsum_band_per_voxel      L    6.375 Loff    6.225 U    6.467 | L-U -0.092 [-0.171, -0.014]      heating L-Loff +0.150 [+0.097, +0.204]      recon Loff-U -0.242 [-0.326, -0.159]
+  Hsum_outside_per_voxel   L    1.159 Loff    0.992 U    1.035 | L-U +0.124 [+0.058, +0.191]      heating L-Loff +0.167 [+0.117, +0.218]      recon Loff-U -0.043 [-0.093, +0.007]
+  Hsum_defect_per_voxel    L    3.325 Loff    3.836 U    3.145 | L-U +0.180 [+0.038, +0.322]      heating L-Loff -0.511 [-0.595, -0.427]      recon Loff-U +0.691 [+0.534, +0.848]
+  iou                      L   72.792 Loff   70.293 U   71.642 | L-U +1.150 [+0.628, +1.672]      heating L-Loff +2.499 [+1.771, +3.227]      recon Loff-U -1.349 [-2.127, -0.570]
+  fp                       L   70.734 Loff   38.934 U   79.250 | L-U -8.516 [-10.982, -6.050]     heating L-Loff +31.801 [+27.538, +36.063]   recon Loff-U -40.316 [-45.300, -35.333]
+  fn                       L   34.391 Loff   67.059 U   33.793 | L-U +0.598 [-0.961, +2.156]      heating L-Loff -32.668 [-36.558, -28.778]   recon Loff-U +33.266 [+29.166, +37.366]
+  share of total entropy in the boundary band (L): 84.6%; band = 1300 of 40000 voxels

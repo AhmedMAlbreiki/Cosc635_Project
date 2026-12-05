@@ -1,0 +1,283 @@
+{
+  "panel": "heldout_test_v3",
+  "positives": 480,
+  "per_family": 60,
+  "families": [
+    "buried_ellipsoid",
+    "buried_box",
+    "tilted_ellipsoid",
+    "dual_void",
+    "rear_pocket",
+    "undercut",
+    "rear_thinning",
+    "rear_pitting"
+  ],
+  "geometry_config": {
+    "defects": {
+      "kind": "volumetric",
+      "families": [
+        "buried_ellipsoid",
+        "buried_box",
+        "tilted_ellipsoid",
+        "dual_void",
+        "rear_pocket",
+        "undercut",
+        "rear_thinning",
+        "rear_pitting"
+      ],
+      "seed": 20261007,
+      "wall_loss_min_fraction": 0.1,
+      "wall_loss_max_fraction": 0.6
+    },
+    "nz": 16,
+    "nxy": 50
+  },
+  "geometry_config_identical": {
+    "A0_reference_L.json": true,
+    "A0_reference_L_s43.json": true,
+    "A0_reference_L_s44.json": true,
+    "A0_reference_U.json": true,
+    "A0_reference_U_s43.json": true,
+    "A0_reference_U_s44.json": true,
+    "N1_50mK_L.json": true,
+    "N1_50mK_L_s43.json": true,
+    "N1_50mK_L_s44.json": true,
+    "N1_50mK_U.json": true,
+    "N1_50mK_U_s43.json": true,
+    "N1_50mK_U_s44.json": true,
+    "N2_wide_L.json": true,
+    "N2_wide_L_s43.json": true,
+    "N2_wide_U.json": true,
+    "N2_wide_U_s43.json": true,
+    "N3_cont_L.json": true,
+    "N3_cont_U.json": true
+  },
+  "hash": "sha256 of the C-contiguous bool occupancy mask [z, y, x] (as evaluate_v2)",
+  "v2_csv_files": {
+    "A0_reference_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "A0_reference_L_s43": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "A0_reference_L_s44": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "A0_reference_U": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "A0_reference_U_s43": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "A0_reference_U_s44": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "B1_history_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "B1_history_U": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "B2_heaterlr_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "B2_tune_U": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R4_70mm_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R4_70mm_U": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R5_long4x_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R5_long4x_L_s43": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R5_long4x_U": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R5_long4x_U_s43": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R6_long9x_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R6_long9x_U": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R7_70mm_long4x_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "R7_70mm_long4x_U": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "X1_amp3_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "X2_temporal_open_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "X3_temporal_closed_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    },
+    "X4_spatiotemporal_L": {
+      "positive_rows": 960,
+      "distinct_hashes": 429,
+      "equals_rendered_v2": true
+    }
+  },
+  "v2_csv_distinct_hashes": 429,
+  "v2_csv_matches_rendering": true,
+  "overlap": {
+    "test_v2_csv": {
+      "total": 60,
+      "per_family": {
+        "buried_ellipsoid": 0,
+        "buried_box": 0,
+        "tilted_ellipsoid": 0,
+        "dual_void": 0,
+        "rear_pocket": 0,
+        "undercut": 0,
+        "rear_thinning": 60,
+        "rear_pitting": 0
+      },
+      "excluding_rear_thinning": 0
+    },
+    "test_v2_rendered": {
+      "total": 60,
+      "per_family": {
+        "buried_ellipsoid": 0,
+        "buried_box": 0,
+        "tilted_ellipsoid": 0,
+        "dual_void": 0,
+        "rear_pocket": 0,
+        "undercut": 0,
+        "rear_thinning": 60,
+        "rear_pitting": 0
+      },
+      "excluding_rear_thinning": 0
+    },
+    "validation": {
+      "total": 59,
+      "per_family": {
+        "buried_ellipsoid": 0,
+        "buried_box": 0,
+        "tilted_ellipsoid": 0,
+        "dual_void": 0,
+        "rear_pocket": 0,
+        "undercut": 0,
+        "rear_thinning": 59,
+        "rear_pitting": 0
+      },
+      "excluding_rear_thinning": 0
+    },
+    "heldout_test_v1": {
+      "total": 59,
+      "per_family": {
+        "buried_ellipsoid": 0,
+        "buried_box": 0,
+        "tilted_ellipsoid": 0,
+        "dual_void": 0,
+        "rear_pocket": 0,
+        "undercut": 0,
+        "rear_thinning": 59,
+        "rear_pitting": 0
+      },
+      "excluding_rear_thinning": 0
+    },
+    "training": {
+      "total": 60,
+      "per_family": {
+        "buried_ellipsoid": 0,
+        "buried_box": 0,
+        "tilted_ellipsoid": 0,
+        "dual_void": 0,
+        "rear_pocket": 0,
+        "undercut": 0,
+        "rear_thinning": 60,
+        "rear_pitting": 0
+      },
+      "excluding_rear_thinning": 0
+    }
+  },
+  "distinct_v3_masks_per_family": {
+    "buried_ellipsoid": 60,
+    "buried_box": 60,
+    "tilted_ellipsoid": 60,
+    "dual_void": 60,
+    "rear_pocket": 60,
+    "undercut": 60,
+    "rear_thinning": 9,
+    "rear_pitting": 60
+  },
+  "empty_v3_masks": 0,
+  "near_duplicate_vs_train": {
+    "buried_ellipsoid": 0,
+    "buried_box": 0,
+    "tilted_ellipsoid": 0,
+    "dual_void": 0,
+    "rear_pocket": 0,
+    "undercut": 5,
+    "rear_thinning": 60,
+    "rear_pitting": 0
+  },
+  "train_epochs": 75,
+  "disjoint_from_v2_and_validation_all_families": false,
+  "disjoint_from_v2_and_validation_excluding_rear_thinning": true,
+  "not_disjoint_by_construction": [
+    "rear_thinning"
+  ],
+  "note": "rear_thinning has ~8-9 realizable masks (mask_census), so its v3 masks repeat v2/validation/training masks; it is excluded from the primary endpoint. The healthy control (all-zero mask) is shared with v2 by design.",
+  "all_configs_same_geometry": true,
+  "seconds": 36.81105399993248,
+  "pass": true
+}

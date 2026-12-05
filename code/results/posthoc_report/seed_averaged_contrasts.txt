@@ -1,0 +1,37 @@
+=== N1: seeds ['', '_s43', '_s44']
+  seed_s42: 3D +0.78 [+0.42, +1.14] (n=420); L 66.92 U 66.14
+  seed_s43: 3D +0.84 [+0.61, +1.06] (n=420); L 67.31 U 66.47
+  seed_s44: 3D +1.53 [+1.18, +1.87] (n=420); L 68.01 U 66.48
+  mean 3D primary       +1.05 [+0.82, +1.28] (n=420)
+  mean 2D primary       +0.47 [+0.31, +0.63] (n=420)
+  mean edge FA primary  -0.19 [-0.32, -0.06] (n=420)
+  mean 3D w/o rear      +0.96 [+0.68, +1.24] (n=300)
+  mean 3D incl thinning +0.92 [+0.72, +1.12] (n=480)
+  L mean / U mean (primary, seed-avg): 67.41 / 66.36
+    buried_box         +0.89 [+0.46, +1.31] (n=60)
+    buried_ellipsoid   +0.84 [+0.06, +1.62] (n=60)
+    dual_void          +1.07 [+0.19, +1.95] (n=60)
+    rear_pitting       +0.84 [+0.54, +1.14] (n=60)
+    rear_pocket        +1.69 [+1.02, +2.36] (n=60)
+    rear_thinning      +0.03 [-0.03, +0.09] (n=60)
+    tilted_ellipsoid   +0.91 [+0.29, +1.52] (n=60)
+    undercut           +1.10 [+0.71, +1.50] (n=60)
+  seed means [0.78  0.838 1.525] positive seeds 3 of 3
+=== C2: seeds ['', '_s43']
+  seed_s42: 3D +0.12 [-0.13, +0.37] (n=420); L 87.01 U 86.89
+  seed_s43: 3D -0.27 [-0.48, -0.05] (n=420); L 86.83 U 87.09
+  mean 3D primary       -0.07 [-0.26, +0.11] (n=420)
+  mean 2D primary       +0.22 [+0.08, +0.35] (n=420)
+  mean edge FA primary  +0.08 [+0.00, +0.16] (n=420)
+  mean 3D w/o rear      +0.01 [-0.24, +0.25] (n=300)
+  mean 3D incl thinning -0.06 [-0.22, +0.10] (n=480)
+  L mean / U mean (primary, seed-avg): 86.92 / 86.99
+    buried_box         +0.15 [-0.36, +0.66] (n=60)
+    buried_ellipsoid   -0.42 [-1.02, +0.17] (n=60)
+    dual_void          +0.08 [-0.50, +0.66] (n=60)
+    rear_pitting       -0.31 [-0.52, -0.09] (n=60)
+    rear_pocket        -0.25 [-0.58, +0.08] (n=60)
+    rear_thinning      +0.00 [-0.00, +0.01] (n=60)
+    tilted_ellipsoid   +0.05 [-0.67, +0.78] (n=60)
+    undercut           +0.18 [-0.10, +0.46] (n=60)
+  seed means [ 0.119 -0.267] positive seeds 1 of 2

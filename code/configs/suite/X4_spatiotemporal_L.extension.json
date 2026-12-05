@@ -1,0 +1,9 @@
+{
+  "k": 3.0,
+  "lo": 0.1,
+  "hi": 1.0,
+  "scale": 5.0,
+  "z_ref": 0.0454,
+  "z_sd": 0.405,
+  "mode": "spatiotemporal"
+}

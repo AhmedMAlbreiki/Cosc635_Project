@@ -1,0 +1,43 @@
+{
+  "checkpoint": "models\\suite\\B2_tune_U_selected\\checkpoint.json",
+  "checkpoint_sha256": "4082368db1e033d34100b368cf7fedbc580de935e98b8017af72186fd6502a85",
+  "checkpoint_step": 1600,
+  "stored_validation_iou": 0.8700642921030521,
+  "condition": "uniform",
+  "split": "heldout_test_v2",
+  "per_family": 60,
+  "healthy": 60,
+  "noise_repeats": 2,
+  "threshold": 0.5,
+  "edge_band_mm": 1.0,
+  "edge_band_definition": "reference 50x50x3 mm voxel neighbourhood of 1.0 mm: +-(5, 1, 1) (z, y, x) voxels",
+  "simulated_plate_mm": [
+    50.0,
+    50.0,
+    3.0
+  ],
+  "equivalent_scale_k": 1.0,
+  "equivalent_plate_mm": [
+    50.0,
+    50.0,
+    3.0
+  ],
+  "equivalent_time_factor": 1.0,
+  "device": "cuda",
+  "torch": "2.14.0+cu130",
+  "seconds": 160.9511248001363,
+  "positives": 960,
+  "healthy_plates": 120,
+  "mean_iou_3d": 0.8593908852587143,
+  "mean_iou_3d_excl_rear_thinning": 0.8393165425175713,
+  "healthy_alarm_rate_ge1": 0.0,
+  "healthy_alarm_rate_ge5": 0.0,
+  "absorbed_J": [
+    11.999993324279785,
+    11.999993324279785
+  ],
+  "absorbed_J_equivalent": [
+    11.999993324279785,
+    11.999993324279785
+  ]
+}

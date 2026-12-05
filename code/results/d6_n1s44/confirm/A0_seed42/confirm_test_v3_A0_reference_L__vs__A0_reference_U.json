@@ -1,0 +1,230 @@
+{
+  "panel": "heldout_test_v3",
+  "config": "A0_reference_L__vs__A0_reference_U",
+  "learned_run": "A0_reference_L",
+  "uniform_run": "A0_reference_U",
+  "seeds": [
+    42
+  ],
+  "primary_plates": 420,
+  "decision": "EQUIVALENT within \u00b10.5 pp (geometry-level only; <3 seeds)",
+  "flags": {
+    "advantage": false,
+    "disadvantage": false,
+    "equivalent_geometry_level": true,
+    "seed_level_ci_excludes_zero": false
+  },
+  "seed_level_ci95": null,
+  "primary_seed_averaged": {
+    "n": 420,
+    "mean": -0.11192504139173598,
+    "sd": 2.6474891179870697,
+    "se": 0.12918424116870145,
+    "low": -0.3658549911007049,
+    "high": 0.14200490831723292,
+    "level": 0.95
+  },
+  "tost": {
+    "margin": 0.5,
+    "alpha": 0.05,
+    "ci_low": -0.3248850576049789,
+    "ci_high": 0.10103497482150695,
+    "equivalent": true,
+    "units": "pp"
+  },
+  "per_seed": {
+    "42": {
+      "primary_n": 420,
+      "learned": 83.75301178012575,
+      "uniform": 83.86493682151749,
+      "delta": {
+        "n": 420,
+        "mean": -0.11192504139173598,
+        "sd": 2.6474891179870697,
+        "se": 0.12918424116870145,
+        "low": -0.3658549911007049,
+        "high": 0.14200490831723292,
+        "level": 0.95
+      },
+      "secondary": {
+        "iou_2d": {
+          "learned": 91.15548112562725,
+          "uniform": 90.7612476178578,
+          "delta": {
+            "n": 420,
+            "mean": 0.39423350776944843,
+            "sd": 2.0449339322256557,
+            "se": 0.0997825586816974,
+            "low": 0.19809673536864839,
+            "high": 0.5903702801702485,
+            "level": 0.95
+          }
+        },
+        "edge_fp": {
+          "learned": 3.872061472890588,
+          "uniform": 4.212217155242494,
+          "delta": {
+            "n": 420,
+            "mean": -0.34015568235190585,
+            "sd": 1.2408277001684926,
+            "se": 0.060546192155549634,
+            "low": -0.45916781099885723,
+            "high": -0.22114355370495448,
+            "level": 0.95
+          }
+        }
+      },
+      "rear_thinning": {
+        "n": 60,
+        "mean": 0.0004500150680541992,
+        "sd": 0.002035117151769793,
+        "se": 0.00026273249454618266,
+        "low": -7.571143920644257e-05,
+        "high": 0.000975741575314841,
+        "level": 0.95
+      },
+      "healthy_alarms": {
+        "learned": {
+          "alarm_ge1": {
+            "k": 0,
+            "n": 120,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.031019166418703472
+          },
+          "alarm_ge5": {
+            "k": 0,
+            "n": 120,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.031019166418703472
+          },
+          "unit": "noise realizations of one pristine geometry"
+        },
+        "uniform": {
+          "alarm_ge1": {
+            "k": 0,
+            "n": 120,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.031019166418703472
+          },
+          "alarm_ge5": {
+            "k": 0,
+            "n": 120,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.031019166418703472
+          },
+          "unit": "noise realizations of one pristine geometry"
+        }
+      }
+    }
+  },
+  "per_family": {
+    "buried_box": {
+      "n": 60,
+      "mean": 0.9975426395734152,
+      "low": 0.22291703833211968,
+      "high": 1.7721682408147106
+    },
+    "buried_ellipsoid": {
+      "n": 60,
+      "mean": -1.0548409819602966,
+      "low": -1.7288321817056256,
+      "high": -0.38084978221496785
+    },
+    "dual_void": {
+      "n": 60,
+      "mean": 0.021085192759831745,
+      "low": -0.6698453036735939,
+      "high": 0.7120156891932574
+    },
+    "rear_pitting": {
+      "n": 60,
+      "mean": 0.3649053970972697,
+      "low": 0.10964580398943698,
+      "high": 0.6201649902051024
+    },
+    "rear_pocket": {
+      "n": 60,
+      "mean": 0.9651706119378408,
+      "low": 0.427410215027969,
+      "high": 1.5029310088477126
+    },
+    "tilted_ellipsoid": {
+      "n": 60,
+      "mean": -1.5693140029907227,
+      "low": -2.50027069212699,
+      "high": -0.6383573138544556
+    },
+    "undercut": {
+      "n": 60,
+      "mean": -0.50802414615949,
+      "low": -0.9264030191884196,
+      "high": -0.08964527313056027
+    }
+  },
+  "depth_strata": {
+    "0.0-0.75 mm": {
+      "n": 84,
+      "mean": 0.28701768744559514,
+      "low": -0.36915482469239996,
+      "high": 0.9431901995835903
+    },
+    "0.75-1.5 mm": {
+      "n": 224,
+      "mean": -0.5373316018709114,
+      "low": -0.8698168371409962,
+      "high": -0.20484636660082658
+    },
+    "1.5-99.0 mm": {
+      "n": 112,
+      "mean": 0.4396810329386166,
+      "low": -0.019694190171712714,
+      "high": 0.8990562560489459
+    }
+  },
+  "size_strata": {
+    "tertile_voxels": [
+      155.99999999999997,
+      320.0
+    ],
+    "small": {
+      "n": 140,
+      "mean": -0.6793807234082903,
+      "low": -1.2353910702077207,
+      "high": -0.12337037660885997
+    },
+    "medium": {
+      "n": 141,
+      "mean": -0.27473566802680915,
+      "low": -0.6709338000406702,
+      "high": 0.12146246398705182
+    },
+    "large": {
+      "n": 139,
+      "mean": 0.6247662811828174,
+      "low": 0.311678660825432,
+      "high": 0.9378539015402029
+    }
+  },
+  "sensitivity_excluding_near_duplicates": {
+    "n": 415,
+    "mean": -0.10634708835417965,
+    "low": -0.363095687767219,
+    "high": 0.15040151105885968
+  },
+  "evaluated_checkpoints": {
+    "A0_reference_L": {
+      "role": "selected",
+      "folder": "models/suite/A0_reference_L_selected",
+      "step": null
+    },
+    "A0_reference_U": {
+      "role": "selected",
+      "folder": "models/suite/A0_reference_U_selected",
+      "step": null
+    }
+  }
+}

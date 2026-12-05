@@ -1,0 +1,87 @@
+{
+  "checkpoint": "models\\suite\\N1_50mK_L_s43_selected\\checkpoint.json",
+  "checkpoint_sha256": "d52815cfe6906c505b7c769ed0887ee53ee2d1058e896e2034f06165c712cd91",
+  "checkpoint_step": 2000,
+  "checkpoint_role": "selected",
+  "checkpoint_resolved": "~\\ThesisThermography\\runs\\learned_heater_suite_20261203\\code\\models\\suite\\N1_50mK_L_s43_selected\\checkpoint.json",
+  "heating_extension": null,
+  "model_extension": null,
+  "stored_validation_iou": 0.7313597000320442,
+  "condition": "learned",
+  "split": "heldout_test_v3",
+  "per_family": 60,
+  "healthy": 60,
+  "noise_repeats": 2,
+  "limit": null,
+  "noise_base": 2200000000,
+  "healthy_noise_base": 2300000000,
+  "repeat_stride": 50000000,
+  "threshold": 0.5,
+  "thresholds": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "edge_band_mm": 1.0,
+  "edge_band_definition": "reference 50x50x3 mm voxel neighbourhood of 1.0 mm: +-(5, 1, 1) (z, y, x) voxels",
+  "simulated_plate_mm": [
+    50.0,
+    50.0,
+    3.0
+  ],
+  "equivalent_scale_k": 1.0,
+  "equivalent_plate_mm": [
+    50.0,
+    50.0,
+    3.0
+  ],
+  "equivalent_time_factor": 1.0,
+  "device": "cuda",
+  "batch": 8,
+  "torch": "2.14.0+cu130",
+  "script_sha256": "f8f193bf7289186c877ccaf3130908b244822f2f9330a40d63ed1e1c3d459561",
+  "seconds": 121.7412988001015,
+  "seconds_per_plate": 0.1127234248149088,
+  "positives": 960,
+  "healthy_plates": 120,
+  "mean_iou_3d": 0.713918162160553,
+  "mean_iou_3d_excl_rear_thinning": 0.6730942635575221,
+  "mean_iou_3d_by_threshold": {
+    "0.30": 0.7020027780924768,
+    "0.35": 0.7057309147319757,
+    "0.40": 0.7089714574821604,
+    "0.45": 0.7118965714141571,
+    "0.50": 0.713918162160553,
+    "0.55": 0.7155989062099252,
+    "0.60": 0.7166472330049146,
+    "0.65": 0.7175312326231505,
+    "0.70": 0.7178885815335282
+  },
+  "mean_iou_2d_by_threshold": {
+    "0.30": 0.8241474388167263,
+    "0.35": 0.8260652654959509,
+    "0.40": 0.8272989262283469,
+    "0.45": 0.8287498288205825,
+    "0.50": 0.8299800606444478,
+    "0.55": 0.8309682143231233,
+    "0.60": 0.8309108543520173,
+    "0.65": 0.8304110343257586,
+    "0.70": 0.8299280712070565
+  },
+  "healthy_alarm_rate_ge1": 0.0,
+  "healthy_alarm_rate_ge5": 0.0,
+  "absorbed_J": [
+    11.999993324279785,
+    11.999993324279785
+  ],
+  "absorbed_J_equivalent": [
+    11.999993324279785,
+    11.999993324279785
+  ]
+}

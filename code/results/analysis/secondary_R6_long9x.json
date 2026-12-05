@@ -1,0 +1,105 @@
+{
+  "learned": "R6_long9x_L",
+  "uniform": "R6_long9x_U",
+  "per_seed": {
+    "42": {
+      "runs": [
+        "R6_long9x_L",
+        "R6_long9x_U"
+      ],
+      "primary_420": {
+        "n": 420,
+        "mean": 2.458,
+        "low": 1.675,
+        "high": 3.242
+      },
+      "without_rear_pitting_and_pocket_300": {
+        "n": 300,
+        "mean": -0.301,
+        "low": -0.977,
+        "high": 0.374
+      },
+      "including_rear_thinning_480": {
+        "n": 480,
+        "mean": 2.151,
+        "low": 1.461,
+        "high": 2.84
+      },
+      "per_family": {
+        "buried_box": {
+          "n": 60,
+          "mean": -2.242,
+          "low": -4.215,
+          "high": -0.27
+        },
+        "buried_ellipsoid": {
+          "n": 60,
+          "mean": -1.285,
+          "low": -2.828,
+          "high": 0.257
+        },
+        "dual_void": {
+          "n": 60,
+          "mean": -0.374,
+          "low": -1.495,
+          "high": 0.747
+        },
+        "rear_pitting": {
+          "n": 60,
+          "mean": 9.405,
+          "low": 7.617,
+          "high": 11.194
+        },
+        "rear_pocket": {
+          "n": 60,
+          "mean": 9.311,
+          "low": 6.583,
+          "high": 12.038
+        },
+        "rear_thinning": {
+          "n": 60,
+          "mean": -0.004,
+          "low": -0.057,
+          "high": 0.049
+        },
+        "tilted_ellipsoid": {
+          "n": 60,
+          "mean": 2.721,
+          "low": 1.07,
+          "high": 4.372
+        },
+        "undercut": {
+          "n": 60,
+          "mean": -0.326,
+          "low": -1.192,
+          "high": 0.54
+        }
+      },
+      "predicted_over_true_voxels": {
+        "learned": 1.5182,
+        "uniform": 1.3056
+      },
+      "validation_matched_steps": {
+        "steps": [
+          1000,
+          1100,
+          1200,
+          1300,
+          1400,
+          1500,
+          1600,
+          1700,
+          1800,
+          1900,
+          2000,
+          2100
+        ],
+        "mean": 2.117,
+        "negative": 2,
+        "mean_without_rear_thinning": 2.309,
+        "final_step_delta": 0.73
+      }
+    }
+  },
+  "pooled": []
+}

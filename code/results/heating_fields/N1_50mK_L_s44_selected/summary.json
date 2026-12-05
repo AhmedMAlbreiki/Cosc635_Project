@@ -1,0 +1,176 @@
+{
+  "checkpoint": "models\\suite\\N1_50mK_L_s44_selected\\checkpoint.json",
+  "checkpoint_step": 1900,
+  "heating_extension": null,
+  "model_extension": null,
+  "stored_validation_iou": 0.7296463187667541,
+  "plates": 256,
+  "passes": 6,
+  "mean_flux": 0.6,
+  "amplitude": 0.2,
+  "max_possible_std": 0.2,
+  "per_pass": [
+    {
+      "pass_index": 1,
+      "mean_flux": 0.6000000238418579,
+      "spatial_std": 0.005928398109972477,
+      "spatial_std_min": 0.003818119876086712,
+      "spatial_std_max": 0.01824330911040306,
+      "spatial_std_pct_of_mean": 0.9880663752555847,
+      "fraction_of_max_modulation": 0.02964198961853981,
+      "field_p1": 0.5824196934700012,
+      "field_p99": 0.6159699559211731,
+      "field_min": 0.5427289009094238,
+      "field_max": 0.6453388333320618,
+      "common_std": 0.0037954887375235558,
+      "plate_specific_std": 0.005015560891479254,
+      "footprint_corr": 0.3197066527625014,
+      "footprint_corr_null_same_family": 0.0834967618236208,
+      "footprint_corr_plate_specific_part": 0.4256442137370219,
+      "inside_minus_outside": 0.010684389621019363,
+      "inside_minus_outside_pct_of_mean": 1.7807316035032272
+    },
+    {
+      "pass_index": 2,
+      "mean_flux": 0.6000000238418579,
+      "spatial_std": 0.008858569897711277,
+      "spatial_std_min": 0.004445692058652639,
+      "spatial_std_max": 0.014364903792738914,
+      "spatial_std_pct_of_mean": 1.4764282703399658,
+      "fraction_of_max_modulation": 0.04429284855723381,
+      "field_p1": 0.5803928375244141,
+      "field_p99": 0.6413738131523132,
+      "field_min": 0.5395326614379883,
+      "field_max": 0.6927197575569153,
+      "common_std": 0.004446814302355051,
+      "plate_specific_std": 0.007876851595938206,
+      "footprint_corr": 0.7656381923173156,
+      "footprint_corr_null_same_family": 0.07083374266598444,
+      "footprint_corr_plate_specific_part": 0.801403118829642,
+      "inside_minus_outside": 0.03989658238632338,
+      "inside_minus_outside_pct_of_mean": 6.649430397720564
+    },
+    {
+      "pass_index": 3,
+      "mean_flux": 0.6000000238418579,
+      "spatial_std": 0.011808735318481922,
+      "spatial_std_min": 0.005938628222793341,
+      "spatial_std_max": 0.02711821347475052,
+      "spatial_std_pct_of_mean": 1.9681224822998047,
+      "fraction_of_max_modulation": 0.059043675661087036,
+      "field_p1": 0.573594868183136,
+      "field_p99": 0.6563663482666016,
+      "field_min": 0.48664194345474243,
+      "field_max": 0.7058968544006348,
+      "common_std": 0.0042615910060703754,
+      "plate_specific_std": 0.011506613343954086,
+      "footprint_corr": 0.7386417313807344,
+      "footprint_corr_null_same_family": 0.05416702970278818,
+      "footprint_corr_plate_specific_part": 0.7705478813087601,
+      "inside_minus_outside": 0.05054657959512302,
+      "inside_minus_outside_pct_of_mean": 8.424429932520503
+    },
+    {
+      "pass_index": 4,
+      "mean_flux": 0.6000000238418579,
+      "spatial_std": 0.012382127344608307,
+      "spatial_std_min": 0.006237283814698458,
+      "spatial_std_max": 0.030180256813764572,
+      "spatial_std_pct_of_mean": 2.063687801361084,
+      "fraction_of_max_modulation": 0.061910636723041534,
+      "field_p1": 0.5777304172515869,
+      "field_p99": 0.662769615650177,
+      "field_min": 0.4628731608390808,
+      "field_max": 0.7406356334686279,
+      "common_std": 0.003978284541517496,
+      "plate_specific_std": 0.012301094830036163,
+      "footprint_corr": 0.7665479978147361,
+      "footprint_corr_null_same_family": 0.054500319713919713,
+      "footprint_corr_plate_specific_part": 0.7798019492765889,
+      "inside_minus_outside": 0.054969081921236854,
+      "inside_minus_outside_pct_of_mean": 9.161513653539476
+    },
+    {
+      "pass_index": 5,
+      "mean_flux": 0.6000000238418579,
+      "spatial_std": 0.012736202217638493,
+      "spatial_std_min": 0.005286375060677528,
+      "spatial_std_max": 0.030017996206879616,
+      "spatial_std_pct_of_mean": 2.1227002143859863,
+      "fraction_of_max_modulation": 0.06368100643157959,
+      "field_p1": 0.5812085270881653,
+      "field_p99": 0.6666353344917297,
+      "field_min": 0.4662468433380127,
+      "field_max": 0.7496759295463562,
+      "common_std": 0.0035986104048788548,
+      "plate_specific_std": 0.012859480455517769,
+      "footprint_corr": 0.789024353493005,
+      "footprint_corr_null_same_family": 0.053097200818293847,
+      "footprint_corr_plate_specific_part": 0.7887664900959602,
+      "inside_minus_outside": 0.057821404454963546,
+      "inside_minus_outside_pct_of_mean": 9.636900742493925
+    },
+    {
+      "pass_index": 6,
+      "mean_flux": 0.6000000238418579,
+      "spatial_std": 0.013141700066626072,
+      "spatial_std_min": 0.006024965085089207,
+      "spatial_std_max": 0.02845589816570282,
+      "spatial_std_pct_of_mean": 2.1902832984924316,
+      "fraction_of_max_modulation": 0.06570849567651749,
+      "field_p1": 0.5822567939758301,
+      "field_p99": 0.6698014140129089,
+      "field_min": 0.4911535680294037,
+      "field_max": 0.7481435537338257,
+      "common_std": 0.0037301990669220686,
+      "plate_specific_std": 0.01321953721344471,
+      "footprint_corr": 0.8300025053322315,
+      "footprint_corr_null_same_family": 0.0537368600247906,
+      "footprint_corr_plate_specific_part": 0.8219731247518212,
+      "inside_minus_outside": 0.0625153479299375,
+      "inside_minus_outside_pct_of_mean": 10.419224654989584
+    }
+  ],
+  "by_family": {
+    "buried_box": {
+      "plates": 32,
+      "spatial_std_pct_of_mean": 1.7175434827804565,
+      "inside_minus_outside_pct_of_mean": 8.459773063659668
+    },
+    "buried_ellipsoid": {
+      "plates": 32,
+      "spatial_std_pct_of_mean": 1.5698463916778564,
+      "inside_minus_outside_pct_of_mean": 8.795120239257812
+    },
+    "dual_void": {
+      "plates": 32,
+      "spatial_std_pct_of_mean": 1.4563887119293213,
+      "inside_minus_outside_pct_of_mean": 8.406106948852539
+    },
+    "rear_pitting": {
+      "plates": 32,
+      "spatial_std_pct_of_mean": 2.479102611541748,
+      "inside_minus_outside_pct_of_mean": 3.501116991043091
+    },
+    "rear_pocket": {
+      "plates": 32,
+      "spatial_std_pct_of_mean": 1.7388231754302979,
+      "inside_minus_outside_pct_of_mean": 7.989819526672363
+    },
+    "rear_thinning": {
+      "plates": 32,
+      "spatial_std_pct_of_mean": 2.30710506439209,
+      "inside_minus_outside_pct_of_mean": NaN
+    },
+    "tilted_ellipsoid": {
+      "plates": 32,
+      "spatial_std_pct_of_mean": 1.5180155038833618,
+      "inside_minus_outside_pct_of_mean": 8.563392639160156
+    },
+    "undercut": {
+      "plates": 32,
+      "spatial_std_pct_of_mean": 1.6255592107772827,
+      "inside_minus_outside_pct_of_mean": 8.035601615905762
+    }
+  }
+}
